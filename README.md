@@ -1,16 +1,13 @@
-## Hi there 👋
+# Gabriel Lopes de Brito
 
-<!--
-**lopes2202/lopes2202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor full stack júnior em Brasília/DF. Trabalho com aplicações web e mobile e com serviços de backend, com foco em APIs REST, autenticação e automação de processos.
 
-Here are some ideas to get you started:
+- **Frontend e mobile:** Next.js, React, React Native, Expo, TypeScript, Angular, Flutter
+- **Backend:** Python, FastAPI, Django, Node.js, APIs REST
+- **Banco de dados:** PostgreSQL, MySQL, SQL Server
+- **Ferramentas:** Git, GitHub, Docker
+- **IA:** integração de LLMs via API (Google Gemini) e engenharia de prompts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Formado em Análise e Desenvolvimento de Sistemas (IESB) e cursando graduação EAD em Inteligência Artificial (Gran Faculdade).
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-lopes-de-brito)
