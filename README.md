@@ -10,4 +10,4 @@ Desenvolvedor full stack júnior em Brasília/DF. Trabalho com aplicações web 
 
 Formado em Análise e Desenvolvimento de Sistemas (IESB) e cursando graduação EAD em Inteligência Artificial (Gran Faculdade).
 
-[LinkedIn](https://www.linkedin.com/in/gabriel-lopes-de-brito-913185376)
+[LinkedIn](https://www.linkedin.com/in/gabriel-lopes-de-brito)
